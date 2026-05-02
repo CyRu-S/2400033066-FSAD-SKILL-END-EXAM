@@ -11,7 +11,7 @@ public class Shipment
 {
     @Id
     @Column(name = "shipment_id", nullable = false)
-    private int shipmentId; // Manual ID — must be provided by user, NOT auto-generated
+    private int shipmentId; 
 
     @Column(name = "name", nullable = false)
     private String name;
@@ -31,7 +31,7 @@ public class Shipment
     @Column(name = "weight")
     private double weight;
 
-    // ── Getters & Setters ──────────────────────────────────────────────────────
+    // Getters & Setters 
 
     public int getShipmentId() { return shipmentId; }
     public void setShipmentId(int shipmentId) { this.shipmentId = shipmentId; }

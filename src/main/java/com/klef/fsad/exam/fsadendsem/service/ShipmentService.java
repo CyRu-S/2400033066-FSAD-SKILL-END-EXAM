@@ -2,6 +2,7 @@ package com.klef.fsad.exam.fsadendsem.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
 import com.klef.fsad.exam.fsadendsem.model.Shipment;
 import com.klef.fsad.exam.fsadendsem.repository.ShipmentRepository;
 
@@ -11,11 +12,6 @@ public class ShipmentService
     @Autowired
     private ShipmentRepository repo;
 
-    /**
-     * Add a new Shipment.
-     * The shipmentId MUST be set by the caller (manual ID, no auto-generation).
-     * Throws IllegalArgumentException if shipmentId is 0 / not provided.
-     */
     public String addShipment(Shipment s) 
     {
         if (s.getShipmentId() == 0) 
@@ -30,10 +26,7 @@ public class ShipmentService
         return "Shipment added successfully with ID: " + s.getShipmentId();
     }
 
-    /**
-     * Update an existing Shipment by ID (PUT).
-     * Only updatable fields: name, date, status, source, destination, weight.
-     */
+
     public String updateShipment(int id, Shipment s) 
     {
         Shipment existing = repo.findById(id)
