@@ -204,6 +204,3 @@ You should see your inserted/updated records.
 
 ---
 
-## 📝 License
-
-This project is created for academic purposes — **KLEF FSAD End Semester Exam**.
