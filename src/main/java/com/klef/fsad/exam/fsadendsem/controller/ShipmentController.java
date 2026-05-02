@@ -15,12 +15,6 @@ public class ShipmentController
     @Autowired
     private ShipmentService service;
 
-    /**
-     * POST /shipment/add
-     * Body (JSON): { "shipmentId": 101, "name": "...", "date": "...", 
-     *               "status": "...", "source": "...", "destination": "...", "weight": 5.5 }
-     * NOTE: shipmentId MUST be provided — it is NOT auto-generated.
-     */
     @PostMapping("/add")
     public ResponseEntity<String> addShipment(@RequestBody Shipment s)
     {
@@ -40,11 +34,6 @@ public class ShipmentController
         }
     }
 
-    /**
-     * PUT /shipment/update/{id}
-     * Body (JSON): { "name": "...", "date": "...", "status": "...",
-     *               "source": "...", "destination": "...", "weight": 7.0 }
-     */
     @PutMapping("/update/{id}")
     public ResponseEntity<String> updateShipment(@PathVariable int id, @RequestBody Shipment s)
     {
